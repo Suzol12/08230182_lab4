@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'sgJourney/styles.css' %}">
+</head>
+<body>
+    <header>
+        <h1>About Me</h1>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/about/">About Me</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="personal">
+            <h2>Personal Details</h2>
+            <p><strong>Name:</strong> Sujal Gurung</p>
+            <p><strong>Age:</strong> 20</p>
+            <p><strong>Email:</strong> 08230204.sce@rub.edu.bt</p>
+        </section>
+
+        <section class="bio">
+            <h2>Biography</h2>
+            <p>I am a student pursuing Information and Communication Technology (ICT). I enjoy learning web development and building projects using Django and other technologies. I am passionate about creating meaningful and interactive web applications.</p>
+        </section>
+
+        <section class="hobbies">
+            <h2>Hobbies & Interests</h2>
+            <p>In my free time, I love <span class="highlight">reading</span>, exploring <span class="highlight">new technologies</span>, and experimenting with coding projects.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sujal Gurung</p>
+    </footer>
+</body>
+</html>
